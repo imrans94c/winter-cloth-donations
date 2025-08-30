@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Winter Cloth Distribute in Sylhet",
+    "image": "https://images.pexels.com/photos/6994831/pexels-photo-6994831.jpeg",
+    "description": "Urgent Winter Cloth needed for Many People. They Don't Have Any Winter Cloth.",
+    "status": "active",
+    "contact": "relief@sylhetcare.org, +8801711122233",
+    "division": "Sylhet"
+  },
+  {
+    "id": 2,
+    "title": "Winter Blanket Distribution",
+    "image": "https://images.pexels.com/photos/6994937/pexels-photo-6994937.jpeg",
+    "description": "Winter Blanket Distribution for Khulna Rural Area. They Are Very Helpless. They Are Suffering for Cold",
+    "status": "upcoming",
+    "contact": "shelters@safehaven.org, +8801888123456",
+    "division": "Khulna"
+  },
+  {
+    "id": 3,
+    "title": "Orphan Need Cloth",
+    "image": "https://images.pexels.com/photos/7345393/pexels-photo-7345393.jpeg",
+    "description": "Orphan Need Cloth They Don't Have Any Cloth for Wearing.",
+    "status": "active",
+    "contact": "education@lightforfuture.org, +8801933445566",
+    "division": "Dhaka"
+  },
+  {
+    "id": 4,
+    "title": "Winter Cloth Distribution Barisal Rural Area ",
+    "image": "https://images.pexels.com/photos/11319522/pexels-photo-11319522.jpeg",
+    "description": "Winter Cloth Distribution Barisal Rural Area. So Many People Are Suffering For Cloth ",
+    "status": "completed",
+    "contact": "water@purelife.org, +8801555443322",
+    "division": "Barisal"
+  },
+  {
+    "id": 5,
+    "title": "Winter Blanket And Cloth Distribution",
+    "image": "https://images.pexels.com/photos/7156157/pexels-photo-7156157.jpeg",
+    "description": "Distribute warm blankets to the poor and homeless in Rajshahi.",
+    "status": "active",
+    "contact": "blankets@warmcare.org, +8801700667788",
+    "division": "Rajshahi"
+  },
+  {
+    "id": 6,
+    "title": "Orphan Support Campaign",
+    "image": "https://images.pexels.com/photos/6995106/pexels-photo-6995106.jpeg",
+    "description": "Providing Cloth, Winter Blanket, and shelter to orphans in Chattogram.",
+    "status": "active",
+    "contact": "orphans@carechattogram.org, +8801900112233",
+    "division": "Chattogram"
+  }
+]
